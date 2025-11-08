@@ -1,0 +1,35 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+
+# -----------------------------
+# Virtual Environments
+# -----------------------------
+venv/
+env/
+.venv/
+.env.bak
+.env.local
+
+# -----------------------------
+# Environment Variables
+# -----------------------------
+.env
+*.env
+
+# -----------------------------
+# IDE / Editor Files
+# -----------------------------
+.vscode
+# Logs / Cache
+# -----------------------------
+*.cache
+*.pytest_cache/
+.pytest_cache/
+__pycache__/
